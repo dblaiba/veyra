@@ -1,0 +1,10 @@
+.logo {
+  display: inline-block;
+  line-height: 0;
+}
+
+.logo img {
+  display: block;
+  height: 0.7em;
+  width: auto;
+}

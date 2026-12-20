@@ -1,0 +1,80 @@
+.frame {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: var(--grey-100);
+}
+
+.img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.4s var(--ease);
+}
+
+.frame:hover .img {
+  transform: scale(1.035);
+}
+
+.placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 16px;
+  text-align: center;
+  font-family: var(--font-tech);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--grey-600);
+  background: repeating-linear-gradient(135deg, #f4f5f6 0 14px, #eceef0 14px 28px);
+}
+
+.placeholder b {
+  color: var(--cyan);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: none;
+}
+
+.plus {
+  position: relative;
+  width: 28px;
+  height: 28px;
+  margin-bottom: 6px;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+}
+
+.plus::before,
+.plus::after {
+  content: '';
+  position: absolute;
+  inset: 50% auto auto 50%;
+  background: currentColor;
+  transform: translate(-50%, -50%);
+}
+
+.plus::before {
+  width: 12px;
+  height: 1.5px;
+}
+
+.plus::after {
+  width: 1.5px;
+  height: 12px;
+}
+
+.dark {
+  background: #111;
+}
+
+.dark .placeholder {
+  color: #9aa1a8;
+  background: repeating-linear-gradient(135deg, #0d0d0d 0 14px, #151515 14px 28px);
+}

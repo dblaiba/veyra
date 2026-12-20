@@ -1,0 +1,38 @@
+.section {
+  padding-top: var(--section-gap);
+}
+
+.head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(32px, 5vw, 120px);
+  align-items: end;
+  margin-bottom: clamp(36px, 4vw, 80px);
+}
+
+.subtitle {
+  margin-bottom: 18px;
+  font-family: var(--font-tech);
+  font-size: clamp(20px, 1.7vw, 32px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.copy p {
+  max-width: 640px;
+  color: var(--grey-600);
+  font-size: clamp(15px, 1.05vw, 19px);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(12px, 1.6vw, 32px);
+}
+
+@media (max-width: 860px) {
+  .head,
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

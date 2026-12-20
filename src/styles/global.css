@@ -1,0 +1,112 @@
+/* ------------------------------------------------------------------
+   VÉYRA design tokens — white / black / cyan
+   Desktop-first: the design canvas is 1920px wide.
+------------------------------------------------------------------- */
+:root {
+  --black: #050505;
+  --white: #ffffff;
+  --cyan: #14cdfa;
+  --cyan-soft: #e8f7fe;
+  --grey-100: #f4f5f6;
+  --grey-200: #e9ebed;
+  --grey-300: #d3d7da;
+  --grey-600: #5b6168;
+
+  --font-display: 'Bebas Neue', 'Oswald', Impact, sans-serif;
+  --font-tech: 'Oxanium', 'Eurostile', system-ui, sans-serif;
+  --font-body: 'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* 120px side gutters on a 1920px canvas, fluid below */
+  --gutter: clamp(20px, 6.25vw, 120px);
+  --section-gap: clamp(72px, 9.4vw, 180px);
+  --nav-h: 72px;
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--black);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+dl,
+dd,
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--cyan);
+  color: var(--black);
+}
+
+:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+
+/* anchored sections clear the sticky nav */
+[id] {
+  scroll-margin-top: calc(var(--nav-h) - 1px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

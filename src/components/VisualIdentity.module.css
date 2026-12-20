@@ -1,0 +1,282 @@
+
+.section {
+  padding-top: clamp(80px, 9vw, 140px);
+}
+
+/* INTRODUCTION */
+
+.head {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: clamp(40px, 8vw, 130px);
+  align-items: end;
+}
+
+.copy {
+  max-width: 510px;
+}
+
+.copy h3 {
+  margin: 0 0 18px;
+  font-family: var(--font-tech);
+  font-size: clamp(23px, 2vw, 34px);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.04em;
+}
+
+.copy p {
+  max-width: 470px;
+  margin: 0;
+  color: var(--grey-600);
+  font-size: clamp(14px, 1vw, 16px);
+  line-height: 1.8;
+}
+
+/* VISUAL SYSTEM */
+
+.system {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(40px, 6vw, 90px);
+  margin-top: clamp(75px, 9vw, 130px);
+}
+
+.paletteSection,
+.typeSection {
+  min-width: 0;
+}
+
+/* SECTION HEADINGS */
+
+.blockHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.blockHead > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.index {
+  font-family: var(--font-tech);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--cyan);
+}
+
+.blockHead h4 {
+  margin: 0;
+  font-family: var(--font-tech);
+  font-size: clamp(17px, 1.35vw, 21px);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+}
+
+.category {
+  font-family: var(--font-tech);
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  color: var(--grey-600);
+}
+
+/* COLOUR PALETTE */
+
+.palette {
+  display: grid;
+  grid-template-columns: 1.2fr 0.85fr 1.2fr;
+  height: clamp(230px, 22vw, 350px);
+
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+}
+
+.swatch {
+  display: flex;
+  align-items: flex-end;
+  min-width: 0;
+  padding: clamp(13px, 1.5vw, 22px);
+
+  background: var(--swatch);
+  transition: filter 0.3s ease;
+}
+
+.swatch:hover {
+  filter: brightness(1.06);
+}
+
+.swatchInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.chipName {
+  font-family: var(--font-tech);
+  font-size: clamp(11px, 0.9vw, 15px);
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.chipHex {
+  font-family: var(--font-tech);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  opacity: 0.7;
+}
+
+.dark {
+  color: var(--white);
+}
+
+.light,
+.cyan {
+  color: var(--black);
+}
+
+/* TYPOGRAPHY */
+
+.type {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.typeItem {
+  display: grid;
+  grid-template-columns: 25px minmax(0, 1fr);
+  column-gap: 14px;
+  align-items: start;
+
+  padding: 22px 0;
+  border-top: 1px solid #e5e5e5;
+}
+
+.typeItem:last-child {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.no {
+  padding-top: 7px;
+  font-family: var(--font-tech);
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--cyan);
+}
+
+.specimen {
+  min-width: 0;
+}
+
+.specimen strong {
+  display: block;
+  font-size: clamp(29px, 2.8vw, 43px);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.045em;
+}
+
+.specimen small {
+  display: block;
+  margin-top: 7px;
+  font-family: var(--font-body, inherit);
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--grey-600);
+}
+
+.role {
+  display: block;
+  grid-column: 2;
+  margin-top: 10px;
+
+  font-family: var(--font-tech);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--grey-600);
+}
+
+/* TABLET */
+
+@media (max-width: 860px) {
+  .head {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .system {
+    grid-template-columns: 1fr;
+    gap: 65px;
+  }
+
+  .palette {
+    height: 300px;
+  }
+
+  .specimen strong {
+    font-size: clamp(32px, 5vw, 46px);
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .section {
+    padding-top: 75px;
+  }
+
+  .system {
+    margin-top: 55px;
+    gap: 50px;
+  }
+
+  .blockHead {
+    margin-bottom: 17px;
+  }
+
+  .category {
+    font-size: 8px;
+  }
+
+  .palette {
+    height: 230px;
+    grid-template-columns: 1.1fr 0.85fr 1.1fr;
+  }
+
+  .swatch {
+    padding: 10px;
+  }
+
+  .chipName {
+    font-size: 10px;
+  }
+
+  .chipHex {
+    font-size: 9px;
+  }
+
+  .typeItem {
+    column-gap: 10px;
+    padding: 19px 0;
+  }
+
+  .specimen strong {
+    font-size: clamp(29px, 8vw, 38px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .swatch {
+    transition: none;
+  }
+}
