@@ -1,7 +1,6 @@
 // Editable section copy and navigation data.
 
-// Verify this address before publishing.
-export const CONTACT_EMAIL = 'hello@designbylaiba.com';
+export const CONTACT_EMAIL = 'hello.designbylaiba@gmail.com';
 
 export const navLinks = [
   { label: 'Brand', href: '#brand' },
