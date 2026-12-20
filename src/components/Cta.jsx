@@ -1,4 +1,3 @@
-
 import Container from './Container.jsx';
 import SectionTitle from './SectionTitle.jsx';
 import Reveal from './Reveal.jsx';
@@ -42,7 +41,8 @@ const icons = {
 };
 
 export default function Cta() {
-  const gmailLink = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(CONTACT_EMAIL)}`;
+  const subject = encodeURIComponent('Project Inquiry');
+  const mailtoLink = `mailto:${CONTACT_EMAIL}?subject=${subject}`;
 
   return (
     <section className={styles.section} aria-labelledby="cta-title">
@@ -86,9 +86,7 @@ export default function Cta() {
           <div className={styles.actions}>
             <a
               className={styles.email}
-              href={gmailLink}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={mailtoLink}
             >
               {CONTACT_EMAIL}
               <span aria-hidden="true">↗</span>
