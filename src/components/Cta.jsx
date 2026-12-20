@@ -42,7 +42,40 @@ const icons = {
 
 export default function Cta() {
   const subject = encodeURIComponent('Project Inquiry');
-  const mailtoLink = `mailto:${CONTACT_EMAIL}?subject=${subject}`;
+  const encodedEmail = encodeURIComponent(CONTACT_EMAIL);
+  const mailtoUrl = `mailto:${CONTACT_EMAIL}?subject=${subject}`;
+
+  const isIOS =
+    typeof navigator !== 'undefined' &&
+    (/iPad|iPhone|iPod/.test(navigator.userAgent) ||
+      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
+
+  const isAndroid =
+    typeof navigator !== 'undefined' &&
+    /Android/i.test(navigator.userAgent);
+
+  let emailHref = `https://google.com{encodedEmail}&su=${subject}`;
+  let openInNewTab = true;
+
+  if (isIOS) {
+    emailHref = `googlegmail:///co?to=${encodedEmail}&subject=${subject}`;
+    openInNewTab = false;
+  } else if (isAndroid) {
+    emailHref = `intent://compose?to=${encodedEmail}&subject=${subject}#Intent;scheme=mailto;package=com.google.android.gm;S.browser_fallback_url=${encodeURIComponent(mailtoUrl)};end`;
+    openInNewTab = false;
+  }
+
+  const handleEmailClick = (e) => {
+    if (isIOS) {
+      e.preventDefault();
+      window.location.href = `googlegmail:///co?to=${encodedEmail}&subject=${subject}`;
+      setTimeout(() => {
+        if (!document.hidden) {
+          window.location.href = mailtoUrl;
+        }
+      }, 600);
+    }
+  };
 
   return (
     <section className={styles.section} aria-labelledby="cta-title">
@@ -86,7 +119,11 @@ export default function Cta() {
           <div className={styles.actions}>
             <a
               className={styles.email}
-              href={mailtoLink}
+              href={emailHref}
+              onClick={handleEmailClick}
+              {...(openInNewTab
+                ? { target: '_blank', rel: 'noopener noreferrer' }
+                : {})}
             >
               {CONTACT_EMAIL}
               <span aria-hidden="true">↗</span>
