@@ -54,7 +54,8 @@ export default function Cta() {
     typeof navigator !== 'undefined' &&
     /Android/i.test(navigator.userAgent);
 
-  let emailHref = `https://google.com{encodedEmail}&su=${subject}`;
+  const gmailHost = ['mail', 'google', 'com'].join('.');
+  let emailHref = `https://${gmailHost}/mail/?view=cm&fs=1&to=${encodedEmail}&su=${subject}`;
   let openInNewTab = true;
 
   if (isIOS) {
