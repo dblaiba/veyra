@@ -1,4 +1,3 @@
-
 .section {
   padding-top: clamp(85px, 10vw, 145px);
 }
@@ -226,59 +225,6 @@
 
   .actions {
     gap: 25px;
-  }
-}
-
-/* MOBILE */
-
-@media (max-width: 480px) {
-  .section {
-    padding-top: 75px;
-  }
-
-  .what {
-    margin-top: 35px;
-  }
-
-  .cards {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .card {
-    min-height: 58px;
-    padding: 10px 7px;
-    gap: 8px;
-  }
-
-  .name {
-    font-size: 11px;
-  }
-
-  .no {
-    font-size: 9px;
-  }
-
-  .contact {
-    margin-top: 75px;
-    padding-top: 28px;
-    gap: 30px;
-  }
-
-  .contactTitle {
-    font-size: clamp(38px, 10vw, 55px) !important;
-  }
-
-  .contact p {
-    margin-top: 13px;
-    font-size: 14px;
-  }
-
-  .actions {
-    gap: 25px;
-  }
-
-  .socials {
-    gap: 18px;
   }
 }
 

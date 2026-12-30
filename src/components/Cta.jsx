@@ -50,9 +50,7 @@ export default function Cta() {
     (/iPad|iPhone|iPod/.test(navigator.userAgent) ||
       (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
 
-  const isAndroid =
-    typeof navigator !== 'undefined' &&
-    /Android/i.test(navigator.userAgent);
+  const isAndroid = typeof navigator !== 'undefined' && /Android/i.test(navigator.userAgent);
 
   const gmailHost = ['mail', 'google', 'com'].join('.');
   let emailHref = `https://${gmailHost}/mail/?view=cm&fs=1&to=${encodedEmail}&su=${subject}`;
@@ -71,9 +69,7 @@ export default function Cta() {
       e.preventDefault();
       window.location.href = `googlegmail:///co?to=${encodedEmail}&subject=${subject}`;
       setTimeout(() => {
-        if (!document.hidden) {
-          window.location.href = mailtoUrl;
-        }
+        if (!document.hidden) window.location.href = mailtoUrl;
       }, 600);
     }
   };
@@ -86,18 +82,10 @@ export default function Cta() {
         </Reveal>
 
         <div className={styles.what}>
-          <Reveal>
-            <h3 className={styles.label}>What I do</h3>
-          </Reveal>
-
+          <Reveal><h3 className={styles.label}>What I do</h3></Reveal>
           <ul className={styles.cards}>
             {cta.whatIDo.map((w, i) => (
-              <Reveal
-                as="li"
-                key={w.no}
-                delay={i * 90}
-                className={styles.card}
-              >
+              <Reveal as="li" key={w.no} delay={i * 90} className={styles.card}>
                 <div className={styles.icon}>{icons[w.icon]}</div>
                 <span className={styles.no}>{w.no}</span>
                 <span className={styles.name}>{w.label}</span>
@@ -108,12 +96,7 @@ export default function Cta() {
 
         <Reveal className={styles.contact}>
           <div>
-            <SectionTitle
-              parts={cta.projectTitle}
-              accent={1}
-              as="h3"
-              className={styles.contactTitle}
-            />
+            <SectionTitle parts={cta.projectTitle} accent={1} as="h3" className={styles.contactTitle} />
             <p>{cta.projectText}</p>
           </div>
 
@@ -122,22 +105,11 @@ export default function Cta() {
               className={styles.email}
               href={emailHref}
               onClick={handleEmailClick}
-              {...(openInNewTab
-                ? { target: '_blank', rel: 'noopener noreferrer' }
-                : {})}
+              {...(openInNewTab ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
             >
               {CONTACT_EMAIL}
               <span aria-hidden="true">↗</span>
             </a>
-
-            <ul className={styles.socials}>
-              {cta.socials.map((s) => (
-                <li key={s.label}>
-                  <span>{s.label}</span>
-                  <small>{s.note}</small>
-                </li>
-              ))}
-            </ul>
           </div>
         </Reveal>
       </Container>

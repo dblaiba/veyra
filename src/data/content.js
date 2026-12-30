@@ -1,4 +1,3 @@
-// Editable section copy and navigation data.
 
 export const CONTACT_EMAIL = 'hello.designbylaiba@gmail.com';
 
@@ -110,7 +109,7 @@ export const packaging = {
 export const brandInAction = {
   title: ['The Brand', 'in Action'],
   subtitle: 'Built to be seen',
-  body: 'From product packaging to lifestyle photography and promotional compositions, VÉYRA maintains a consistent visual identity across every touchpoint. A product sports nutrition concept bringing identity, functionality and product experience together.',
+  body: 'From product packaging to lifestyle photography and promotional compositions, VÉYRA maintains a consistent visual identity across every touchpoint. A sports nutrition concept bringing identity, functionality and product experience together.',
 };
 
 export const closing = {
@@ -129,14 +128,8 @@ export const cta = {
   ],
   projectTitle: ['Have a project', 'in mind?'],
   projectText: "Let's turn your idea into something worth remembering.",
-  socials: [
-    { label: 'Behance', note: 'Coming soon' },
-    { label: 'LinkedIn', note: 'Coming soon' },
-    { label: 'Portfolio', note: 'Coming soon' },
-  ],
 };
 
 export const footer = {
-  left: 'Designed by Laiba',
   right: 'Thank you for your time.',
 };

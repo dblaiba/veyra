@@ -45,7 +45,7 @@ const projectInfo = [
   {
     icon: Users,
     label: "Audience",
-    value: "Men, 18–35",
+    value: "Men, 18–40",
   },
   {
     icon: Layers,
@@ -101,6 +101,10 @@ export default function Hero() {
           name="hero"
           alt="VÉYRA sports nutrition kit featuring shaker and training essentials"
           ratio="21 / 9"
+          sizes="100vw"
+          priority
+          width={1699}
+          height={1033}
         />
       </Reveal>
     </section>

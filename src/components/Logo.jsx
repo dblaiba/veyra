@@ -1,4 +1,3 @@
-
 import markDark from '../assets/logo/veyralogo-mark.svg';
 import markLight from '../assets/logo/veyralogo-mark-light.svg';
 import styles from './Logo.module.css';
@@ -33,6 +32,9 @@ export default function Logo({
       <img
         src={tone === 'light' ? markLight : markDark}
         alt="VÉYRA"
+        width="418"
+        height="182"
+        decoding="async"
       />
     </span>
   );

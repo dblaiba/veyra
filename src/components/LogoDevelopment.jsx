@@ -45,8 +45,6 @@ export default function LogoDevelopment() {
           />
         </Reveal>
 
-        {/* LOGO PRESENTATION */}
-
         <div className={styles.feature}>
           <Reveal className={styles.stage}>
             <span className={styles.stageLabel}>
@@ -65,10 +63,7 @@ export default function LogoDevelopment() {
             </span>
           </Reveal>
 
-          <Reveal
-            delay={120}
-            className={styles.copy}
-          >
+          <Reveal delay={120} className={styles.copy}>
             <span className={styles.copyLabel}>
               THE IDEA BEHIND THE MARK
             </span>
@@ -80,8 +75,6 @@ export default function LogoDevelopment() {
             </div>
           </Reveal>
         </div>
-
-        {/* LOGO DEVELOPMENT PROCESS */}
 
         <div className={styles.process}>
           <Reveal className={styles.processHeading}>

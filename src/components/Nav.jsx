@@ -10,7 +10,6 @@ export default function Nav() {
   const [scrolled, setScrolled] = useState(false);
   const bar = useRef(null);
 
-  // scroll progress bar + solid background after the hero starts
   useEffect(() => {
     let frame = 0;
     const update = () => {
@@ -33,7 +32,6 @@ export default function Nav() {
     };
   }, []);
 
-  // highlight the link for the section in view
   useEffect(() => {
     const targets = navLinks.map((l) => document.querySelector(l.href)).filter(Boolean);
     if (!targets.length || typeof IntersectionObserver === 'undefined') return undefined;

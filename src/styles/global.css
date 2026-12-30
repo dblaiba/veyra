@@ -1,7 +1,43 @@
-/* ------------------------------------------------------------------
-   VÉYRA design tokens — white / black / cyan
-   Desktop-first: the design canvas is 1920px wide.
-------------------------------------------------------------------- */
+@font-face {
+  font-family: "Bebas Neue";
+  src: url("/fonts/bebas-neue-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Oxanium";
+  src: url("/fonts/oxanium-500.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Oxanium";
+  src: url("/fonts/oxanium-600.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Oxanium";
+  src: url("/fonts/oxanium-700.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter Variable";
+  src: url("/fonts/inter-latin-variable.woff2") format("woff2-variations");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
 :root {
   --black: #050505;
   --white: #ffffff;
@@ -12,9 +48,10 @@
   --grey-300: #d3d7da;
   --grey-600: #5b6168;
 
-  --font-display: 'Bebas Neue', 'Oswald', Impact, sans-serif;
-  --font-tech: 'Oxanium', 'Eurostile', system-ui, sans-serif;
-  --font-body: 'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: "Bebas Neue", "Oswald", Impact, sans-serif;
+  --font-tech: "Oxanium", "Eurostile", system-ui, sans-serif;
+  --font-body:
+    "Inter Variable", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   /* 120px side gutters on a 1920px canvas, fluid below */
   --gutter: clamp(20px, 6.25vw, 120px);
@@ -93,7 +130,6 @@ button {
   outline-offset: 3px;
 }
 
-/* anchored sections clear the sticky nav */
 [id] {
   scroll-margin-top: calc(var(--nav-h) - 1px);
 }
@@ -102,6 +138,7 @@ button {
   html {
     scroll-behavior: auto;
   }
+
   *,
   *::before,
   *::after {

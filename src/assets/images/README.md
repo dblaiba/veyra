@@ -1,18 +1,30 @@
-# VÉYRA project images
+# Project images
 
-Project images are loaded automatically by `ImageSlot.jsx`. Keep the filenames below (the extension may be `.jpg`, `.jpeg`, `.png`, `.webp`, `.avif` or `.svg`).
+Project images are loaded automatically by `ImageSlot.jsx`. All converted project assets use `.webp` filenames.
 
-| File name (no extension) | Where it appears | Suggested ratio |
-| --- | --- | --- |
-| `hero` | Full-width banner under the introduction | 21:9 |
-| `brand-idea-1`, `brand-idea-2` | The Brand Idea | 4:3 |
-| `direction-box`, `direction-products` | Creative Direction | 3:2 |
-| `logo-sketch-1`, `logo-sketch-2`, `logo-sketch-3` | Logo Development | 4:3 |
-| `product-ignite`, `product-ignite-back` | IGNITE pre-workout | 4:3 |
-| `product-hydro` | HYDRO electrolytes | 4:3 |
-| `shaker-1`, `shaker-2` | Performance Shaker | 4:5 |
-| `packaging-box` | Mailer box | 5:4 |
-| `packaging-card` | Instruction card | 4:3 |
-| `action-1` through `action-5` | Brand in Action gallery | Mixed |
+## Naming convention
 
-For performance, export images close to their displayed dimensions, use WebP where practical, and provide descriptive alt text in the relevant component.
+Use lowercase, descriptive filenames, for example: `hero.webp`, `packaging-box.webp`, or `action-1.webp`.
+
+## Existing assets
+
+- action-1.webp
+- action-2.webp
+- action-3.webp
+- action-4.webp
+- action-5.webp
+- brand-idea-1.webp
+- brand-idea-2.webp
+- direction-box.webp
+- direction-products.webp
+- hero.webp
+- logo-sketch-1.webp
+- logo-sketch-2.webp
+- logo-sketch-3.webp
+- packaging-box.webp
+- packaging-card.webp
+- product-hydro.webp
+- product-ignite-back.webp
+- product-ignite.webp
+- shaker-1.webp
+- shaker-2.webp
